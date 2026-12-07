@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Muses on the papers</title>
+		<link>https://d.newbend.art/muses/</link>
+		<description>Recent content in Muses on the papers</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 30 Jun 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://d.newbend.art/muses/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Saif Bajnaid and his chess set</title>
+				<link>https://d.newbend.art/muses/chess/</link>
+				<pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/muses/chess/</guid>
+				<description>&lt;p&gt;Chess became a recent obsession of mine. I fell ill sometime last year and picked it up while I quarantined in my studio- I got pretty good too. Learned some of the basic openings and familiarized myself with some of the top dawgs in the sport such as &lt;a href=&#34;https://en.wikipedia.org/wiki/Magnus_Carlsen&#34;&gt;Magnus Carlsen&lt;/a&gt;. I knew I was getting good when&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Pasaquan</title>
+				<link>https://d.newbend.art/muses/pasaquan/</link>
+				<pubDate>Tue, 10 Mar 2026 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/muses/pasaquan/</guid>
+				<description>&lt;p&gt;Pasaquan is an art site in Buena Vista, GA (pronounced byoona vih-stah). The site was created by an unusual man by the name of Eddie Owens Martin who later became known as St. EOM (pronounced saint oam). The site has undergone many restoration projects over the years lead by the Kohler Foundation, Columbus State University, and the Pasaquan Preservation Society.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
