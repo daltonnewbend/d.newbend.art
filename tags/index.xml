@@ -1,18 +1,53 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>Tags on the papers</title>
+		<title>Tags on dalton newbend</title>
 		<link>https://d.newbend.art/tags/</link>
-		<description>Recent content in Tags on the papers</description>
+		<description>Recent content in Tags on dalton newbend</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
 		
 		
 		
 		
-			<lastBuildDate>Mon, 12 Dec 2022 10:45:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 31 Mar 2024 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://d.newbend.art/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Biscuits</title>
+				<link>https://d.newbend.art/tags/biscuits/</link>
+				<pubDate>Sun, 31 Mar 2024 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/biscuits/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Breakfast</title>
+				<link>https://d.newbend.art/tags/breakfast/</link>
+				<pubDate>Sun, 31 Mar 2024 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/breakfast/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Brunch</title>
+				<link>https://d.newbend.art/tags/brunch/</link>
+				<pubDate>Sun, 31 Mar 2024 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/brunch/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Southern</title>
+				<link>https://d.newbend.art/tags/southern/</link>
+				<pubDate>Sun, 31 Mar 2024 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/southern/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Supper</title>
+				<link>https://d.newbend.art/tags/supper/</link>
+				<pubDate>Sun, 31 Mar 2024 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/supper/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Dessert</title>
 				<link>https://d.newbend.art/tags/dessert/</link>
@@ -25,27 +60,6 @@
 				<link>https://d.newbend.art/tags/bbq/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://d.newbend.art/tags/bbq/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Biscuits</title>
-				<link>https://d.newbend.art/tags/biscuits/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/biscuits/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Breakfast</title>
-				<link>https://d.newbend.art/tags/breakfast/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/breakfast/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Brunch</title>
-				<link>https://d.newbend.art/tags/brunch/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/brunch/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -196,13 +210,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Southern</title>
-				<link>https://d.newbend.art/tags/southern/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/southern/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Spiced</title>
 				<link>https://d.newbend.art/tags/spiced/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -221,13 +228,6 @@
 				<link>https://d.newbend.art/tags/sugar/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://d.newbend.art/tags/sugar/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Supper</title>
-				<link>https://d.newbend.art/tags/supper/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/supper/</guid>
 				<description></description>
 			</item>
 			<item>
