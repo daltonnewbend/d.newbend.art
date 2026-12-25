@@ -10,9 +10,65 @@
 		
 		
 		
-			<lastBuildDate>Sun, 31 Mar 2024 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Wed, 10 Dec 2025 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://d.newbend.art/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cake</title>
+				<link>https://d.newbend.art/tags/cake/</link>
+				<pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/cake/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Chocolate</title>
+				<link>https://d.newbend.art/tags/chocolate/</link>
+				<pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/chocolate/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Curd</title>
+				<link>https://d.newbend.art/tags/curd/</link>
+				<pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/curd/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Custard</title>
+				<link>https://d.newbend.art/tags/custard/</link>
+				<pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/custard/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Dessert</title>
+				<link>https://d.newbend.art/tags/dessert/</link>
+				<pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/dessert/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Lemon</title>
+				<link>https://d.newbend.art/tags/lemon/</link>
+				<pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/lemon/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Pudding</title>
+				<link>https://d.newbend.art/tags/pudding/</link>
+				<pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/pudding/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Pumpkin</title>
+				<link>https://d.newbend.art/tags/pumpkin/</link>
+				<pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/pumpkin/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Biscuits</title>
 				<link>https://d.newbend.art/tags/biscuits/</link>
@@ -49,10 +105,59 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Dessert</title>
-				<link>https://d.newbend.art/tags/dessert/</link>
-				<pubDate>Mon, 12 Dec 2022 10:45:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/dessert/</guid>
+				<title>Joshua-Favorite</title>
+				<link>https://d.newbend.art/tags/joshua-favorite/</link>
+				<pubDate>Sun, 02 Apr 2023 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/joshua-favorite/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Pancakes</title>
+				<link>https://d.newbend.art/tags/pancakes/</link>
+				<pubDate>Sun, 02 Apr 2023 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/pancakes/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Sugar</title>
+				<link>https://d.newbend.art/tags/sugar/</link>
+				<pubDate>Sun, 02 Apr 2023 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/sugar/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Icing</title>
+				<link>https://d.newbend.art/tags/icing/</link>
+				<pubDate>Sun, 10 Apr 2022 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/icing/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Pie</title>
+				<link>https://d.newbend.art/tags/pie/</link>
+				<pubDate>Wed, 01 Dec 2021 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/pie/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Scottish</title>
+				<link>https://d.newbend.art/tags/scottish/</link>
+				<pubDate>Sun, 10 Oct 2021 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/scottish/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Chicken</title>
+				<link>https://d.newbend.art/tags/chicken/</link>
+				<pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/chicken/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Chicken-Nuggets</title>
+				<link>https://d.newbend.art/tags/chicken-nuggets/</link>
+				<pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
+				<guid>https://d.newbend.art/tags/chicken-nuggets/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -63,34 +168,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Cake</title>
-				<link>https://d.newbend.art/tags/cake/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/cake/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Chicken</title>
-				<link>https://d.newbend.art/tags/chicken/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/chicken/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Chicken-Nuggets</title>
-				<link>https://d.newbend.art/tags/chicken-nuggets/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/chicken-nuggets/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Chocolate</title>
-				<link>https://d.newbend.art/tags/chocolate/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/chocolate/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Crock-Pot</title>
 				<link>https://d.newbend.art/tags/crock-pot/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -98,45 +175,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Curd</title>
-				<link>https://d.newbend.art/tags/curd/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/curd/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Custard</title>
-				<link>https://d.newbend.art/tags/custard/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/custard/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Fall</title>
 				<link>https://d.newbend.art/tags/fall/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://d.newbend.art/tags/fall/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Icing</title>
-				<link>https://d.newbend.art/tags/icing/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/icing/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Joshua-Favorite</title>
-				<link>https://d.newbend.art/tags/joshua-favorite/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/joshua-favorite/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Lemon</title>
-				<link>https://d.newbend.art/tags/lemon/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/lemon/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -161,20 +203,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Pancakes</title>
-				<link>https://d.newbend.art/tags/pancakes/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/pancakes/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Pie</title>
-				<link>https://d.newbend.art/tags/pie/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/pie/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Pork</title>
 				<link>https://d.newbend.art/tags/pork/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -182,31 +210,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Pudding</title>
-				<link>https://d.newbend.art/tags/pudding/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/pudding/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Pumpkin</title>
-				<link>https://d.newbend.art/tags/pumpkin/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/pumpkin/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Sauce</title>
 				<link>https://d.newbend.art/tags/sauce/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://d.newbend.art/tags/sauce/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Scottish</title>
-				<link>https://d.newbend.art/tags/scottish/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/scottish/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -221,13 +228,6 @@
 				<link>https://d.newbend.art/tags/stock/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://d.newbend.art/tags/stock/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Sugar</title>
-				<link>https://d.newbend.art/tags/sugar/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://d.newbend.art/tags/sugar/</guid>
 				<description></description>
 			</item>
 			<item>
